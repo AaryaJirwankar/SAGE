@@ -1,0 +1,21 @@
+failure_code,asset_type,description
+PUMP-SEAL,centrifugal_pump,Mechanical seal faces worn
+PUMP-BRG,centrifugal_pump,Drive-end bearing failure due to lubrication loss
+PUMP-CAV,centrifugal_pump,Cavitation due to choked suction strainer
+PUMP-OVLD,centrifugal_pump,Impeller partially blocked by debris causing high current
+COMP-LOWP,air_compressor,Air leaks at header joints and worn inlet valve
+COMP-TEMP,air_compressor,Oil cooler fins clogged with dust
+COMP-OILC,air_compressor,Oil separator element saturated
+COMP-DRAIN,air_compressor,Auto drain valve stuck closed
+CONV-TRACK,belt_conveyor,Tail pulley misaligned
+CONV-SLIP,belt_conveyor,Low belt tension and worn pulley lagging
+CONV-GBX,belt_conveyor,Low gearbox oil level and output shaft seal leak
+CONV-JAM,belt_conveyor,Material jam at transfer chute
+AHU-FILT,air_handling_unit,Pre-filters and fine filters clogged
+AHU-BELT,air_handling_unit,Fan V-belt worn
+AHU-DRAIN,air_handling_unit,Condensate drain pan and trap blocked
+AHU-DP,air_handling_unit,Supply damper actuator failed
+BLR-FLAME,steam_boiler,Flame sensor dirty
+BLR-LWL,steam_boiler,Feed water pump suction strainer choked
+BLR-PRES,steam_boiler,Pressure switch out of calibration
+BLR-SCALE,steam_boiler,Scale build-up on fire tubes

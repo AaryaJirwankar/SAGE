@@ -1,0 +1,12 @@
+[
+  {
+    "tenant_id": "acme-steel",
+    "name": "Acme Steel Works",
+    "site": "Pune Plant"
+  },
+  {
+    "tenant_id": "nova-pharma",
+    "name": "Nova Pharma Ltd",
+    "site": "Nashik Plant"
+  }
+]

@@ -1,0 +1,9 @@
+technician_id,tenant_id,name,trade
+T-101,acme-steel,Rahul Patil,Mechanical
+T-102,acme-steel,Sneha Kulkarni,Electrical
+T-103,acme-steel,Imran Shaikh,Mechanical
+T-104,acme-steel,Priya Deshmukh,Supervisor
+T-201,nova-pharma,Amit Joshi,HVAC
+T-202,nova-pharma,Kavya Nair,Mechanical
+T-203,nova-pharma,Sanjay Pawar,Utilities
+T-204,nova-pharma,Meera Iyer,Supervisor

@@ -1,0 +1,31 @@
+tenant_id,part_no,description,asset_type,qty_on_hand,store_location,lead_time_days
+acme-steel,MS-2040,Mechanical seal 40mm,centrifugal_pump,3,Main Store,5
+acme-steel,BRG-6309,Deep groove ball bearing 6309,centrifugal_pump,1,Main Store,3
+acme-steel,IVK-75,Inlet valve kit GA-75,air_compressor,8,Main Store,5
+acme-steel,OF-110,Compressor oil filter,air_compressor,9,Main Store,5
+acme-steel,SEP-300,Oil separator element,air_compressor,0,Main Store,14
+acme-steel,ADV-15,Auto drain valve,air_compressor,6,Main Store,14
+acme-steel,LAG-500,Pulley lagging sheet 500mm,belt_conveyor,6,Main Store,3
+acme-steel,GBX-OIL-220,"Gear oil ISO VG 220, 20L",belt_conveyor,9,Main Store,7
+acme-steel,OS-55,Gearbox output oil seal 55mm,belt_conveyor,10,Main Store,5
+acme-steel,FLT-PRE-24,Pre-filter 24x24 G4,air_handling_unit,3,Main Store,14
+acme-steel,FLT-FINE-24,Fine filter 24x24 F8,air_handling_unit,7,Main Store,7
+acme-steel,VB-A42,V-belt A42,air_handling_unit,8,Main Store,7
+acme-steel,DA-24V,Damper actuator 24V,air_handling_unit,9,Main Store,7
+acme-steel,FR-10,Flame rod sensor,steam_boiler,5,Main Store,14
+acme-steel,PS-150,Steam pressure switch 0-15 bar,steam_boiler,9,Main Store,3
+nova-pharma,MS-2040,Mechanical seal 40mm,centrifugal_pump,5,Engineering Store,14
+nova-pharma,BRG-6309,Deep groove ball bearing 6309,centrifugal_pump,7,Engineering Store,7
+nova-pharma,IVK-75,Inlet valve kit GA-75,air_compressor,6,Engineering Store,3
+nova-pharma,OF-110,Compressor oil filter,air_compressor,8,Engineering Store,7
+nova-pharma,SEP-300,Oil separator element,air_compressor,2,Engineering Store,3
+nova-pharma,ADV-15,Auto drain valve,air_compressor,9,Engineering Store,7
+nova-pharma,LAG-500,Pulley lagging sheet 500mm,belt_conveyor,5,Engineering Store,7
+nova-pharma,GBX-OIL-220,"Gear oil ISO VG 220, 20L",belt_conveyor,5,Engineering Store,5
+nova-pharma,OS-55,Gearbox output oil seal 55mm,belt_conveyor,6,Engineering Store,5
+nova-pharma,FLT-PRE-24,Pre-filter 24x24 G4,air_handling_unit,3,Engineering Store,3
+nova-pharma,FLT-FINE-24,Fine filter 24x24 F8,air_handling_unit,12,Engineering Store,14
+nova-pharma,VB-A42,V-belt A42,air_handling_unit,2,Engineering Store,7
+nova-pharma,DA-24V,Damper actuator 24V,air_handling_unit,0,Engineering Store,3
+nova-pharma,FR-10,Flame rod sensor,steam_boiler,6,Engineering Store,7
+nova-pharma,PS-150,Steam pressure switch 0-15 bar,steam_boiler,8,Engineering Store,5

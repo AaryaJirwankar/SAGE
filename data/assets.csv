@@ -1,0 +1,22 @@
+asset_id,tenant_id,name,asset_type,location,manufacturer,model,install_date,criticality,last_service_date,status
+ACM-P-101,acme-steel,Cooling Water Pump 1,centrifugal_pump,Rolling Mill - Cooling Bay,Kirloskar,KDS-540,2019-03-12,High,2026-11-12,Running
+ACM-P-102,acme-steel,Cooling Water Pump 2,centrifugal_pump,Rolling Mill - Cooling Bay,Kirloskar,KDS-540,2019-03-12,High,2026-11-04,Running
+ACM-P-103,acme-steel,Descaling Pump,centrifugal_pump,Hot Strip Line,Grundfos,CR-64,2021-07-01,High,2026-11-18,Running
+ACM-P-104,acme-steel,Effluent Transfer Pump,centrifugal_pump,ETP Area,KSB,Etanorm 65,2017-11-20,Medium,2026-11-15,Running
+ACM-C-201,acme-steel,Main Air Compressor,air_compressor,Compressor House,Atlas Copco,GA-75,2018-05-15,High,2026-09-18,Running
+ACM-C-202,acme-steel,Standby Air Compressor,air_compressor,Compressor House,Atlas Copco,GA-75,2018-05-15,Medium,2026-07-31,Running
+ACM-CV-301,acme-steel,Coil Conveyor A,belt_conveyor,Finishing Line,Elecon,BC-1200,2016-09-01,High,2026-10-16,Running
+ACM-CV-302,acme-steel,Scrap Conveyor,belt_conveyor,Scrap Yard,Elecon,BC-800,2016-09-01,Low,2026-11-09,Down
+ACM-CV-303,acme-steel,Coil Conveyor B,belt_conveyor,Finishing Line,Elecon,BC-1200,2020-02-10,High,2026-10-14,Running
+ACM-B-401,acme-steel,Process Steam Boiler,steam_boiler,Utility Block,Thermax,Shellmax 4T,2015-04-01,High,2026-11-14,Running
+ACM-A-501,acme-steel,Control Room AHU,air_handling_unit,Main Control Room,Blue Star,AHU-15TR,2020-06-18,Medium,2026-11-07,Running
+ACM-A-502,acme-steel,Admin Block AHU,air_handling_unit,Admin Block,Blue Star,AHU-10TR,2020-06-18,Low,2026-11-05,Running
+NVP-AHU-201,nova-pharma,Cleanroom AHU 1,air_handling_unit,Oral Solids - Grade C Cleanroom,Daikin,DAH-25TR,2021-01-10,Critical,2026-10-17,Running
+NVP-AHU-202,nova-pharma,Cleanroom AHU 2,air_handling_unit,Sterile Fill - Grade B Cleanroom,Daikin,DAH-25TR,2021-01-10,Critical,2026-11-09,Running
+NVP-AHU-203,nova-pharma,Warehouse AHU,air_handling_unit,Finished Goods Warehouse,Daikin,DAH-15TR,2019-08-22,Medium,2026-11-17,Running
+NVP-P-101,nova-pharma,Purified Water Pump,centrifugal_pump,Water System Room,Grundfos,CRN-10,2021-01-10,Critical,2026-11-27,Running
+NVP-P-102,nova-pharma,Chilled Water Pump,centrifugal_pump,Chiller Plant,KSB,Etanorm 80,2019-08-22,High,2026-10-14,Running
+NVP-C-301,nova-pharma,Oil-free Air Compressor,air_compressor,Utility Block,Atlas Copco,ZT-55,2020-03-03,Critical,2026-10-28,Running
+NVP-B-401,nova-pharma,Clean Steam Boiler,steam_boiler,Utility Block,Thermax,Shellmax 2T,2018-12-12,High,2026-11-10,Running - Degraded
+NVP-CV-501,nova-pharma,Packing Line Conveyor,belt_conveyor,Packing Hall 2,Elecon,BC-600,2022-05-05,Medium,2026-09-11,Running
+NVP-CV-502,nova-pharma,Carton Conveyor,belt_conveyor,Packing Hall 2,Elecon,BC-600,2022-05-05,Low,2026-09-19,Running

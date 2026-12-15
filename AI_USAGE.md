@@ -1,0 +1,220 @@
+# SAGE — AI Usage Documentation
+
+**Developer:** Aarya Jirwankar
+**Project:** Semantic Agent for Grounded Execution (SAGE)
+**Assignment:** Verdantis AI Intern Take-Home Assignment
+**Date:** 15 December 2026
+
+## 1. AI Tools Used
+
+| Tool | Purpose |
+|---|---|
+| ChatGPT (OpenAI) | Assignment analysis, technical guidance, development planning, troubleshooting and documentation |
+| Visual Studio Code | Primary development environment |
+
+VS Code is listed as the development environment, not
+as an AI assistant. GitHub Copilot and Windsurf have
+not been used for implementation at this stage.
+
+## 2. AI-Assisted Development Approach
+
+ChatGPT is being used as a technical development
+assistant throughout the project.
+
+The development process follows an incremental workflow:
+
+1. Understand the assignment requirements.
+2. Discuss implementation options.
+3. Review suggested commands and their purpose.
+4. Execute commands in the local development environment.
+5. Verify actual outputs.
+6. Diagnose and resolve errors.
+7. Document decisions and results.
+8. Proceed to the next development step.
+
+Commands are executed by the developer in VS Code.
+Terminal outputs and screenshots are shared with
+ChatGPT for verification and troubleshooting.
+
+## 3. Initial AI Assistance
+
+AI assistance has been used for:
+
+- Understanding the Verdantis assignment requirements.
+- Identifying mandatory deliverables and constraints.
+- Discussing potential agent architecture and technologies.
+- Selecting the project name and its acronym.
+- Comparing VS Code and Windsurf.
+- Git installation and configuration guidance.
+- Resolving Git PATH configuration issues.
+- Initializing the local Git repository.
+- Creating and verifying .gitignore rules.
+- Creating an isolated Python virtual environment.
+- Resolving PowerShell execution policy restrictions.
+- Selecting the project-specific Python interpreter.
+- Drafting development setup documentation.
+
+## 4. Main Prompts and Instructions
+
+The following are representative prompts and
+instructions from the development conversation.
+Some are summarized for readability rather than
+reproduced as verbatim transcripts.
+
+### Prompt 01 — Assignment Analysis
+
+Review the supplied assignment README and identify
+the mandatory requirements, technical constraints,
+repository structure, evaluation criteria and
+submission deliverables.
+
+### Prompt 02 — Project Naming
+
+Suggest a meaningful project name that reflects
+the actual functionality of the troubleshooting
+agent and its technical architecture.
+
+### Prompt 03 — Development Environment Selection
+
+Compare VS Code and Windsurf for this project.
+Explain which environment is appropriate given
+the existing setup and submission deadline.
+
+### Prompt 04 — Incremental Development
+
+"Let's start one by one, one step at a time.
+Do not rush, do not jump, do not ignore any minor step."
+
+### Prompt 05 — Assignment Compliance
+
+Follow the exact file names, folder structure
+and technical guidelines specified in the original
+assignment README.
+
+### Prompt 06 — Development Documentation
+
+Document the Git installation process, configuration
+changes, encountered errors, troubleshooting steps
+and development decisions in the repository.
+
+### Prompt 07 — Error Resolution
+
+Analyze terminal errors using the actual screenshots
+and provide appropriate solutions without making
+unnecessary permanent system configuration changes.
+
+## 5. AI-Assisted Troubleshooting
+
+| Issue | AI Assistance | Verification |
+|---|---|---|
+| Git command not recognized | Identified PATH configuration issue and suggested temporary and persistent user-level updates | Git version successfully returned after restarting VS Code |
+| Terminal display glitch | Suggested reopening the integrated terminal | Readable output obtained |
+| Virtual environment activation blocked | Identified PowerShell execution policy restriction and suggested process-scoped RemoteSigned policy | Virtual environment successfully activated |
+| Python interpreter selection | Guided selection of the project-specific interpreter | Terminal interpreter path verified and editor selection confirmed by developer |
+
+The terminal display issue occurred again later.
+Its underlying cause has not been established.
+
+Detailed troubleshooting commands and results
+are maintained in SETUP_LOG.md.
+
+## 6. Developer Responsibilities
+
+The developer is responsible for:
+
+- Reviewing AI-generated suggestions.
+- Executing and verifying development commands.
+- Understanding the project architecture.
+- Reviewing generated source code.
+- Testing functionality against assignment requirements.
+- Protecting credentials and API keys.
+- Reporting evaluation results accurately.
+- Explaining implementation decisions during the interview.
+
+AI-generated suggestions are not treated as
+automatically correct or verified.
+
+## 7. Security and Responsible AI Usage
+
+- API keys must not be committed to GitHub.
+- Sensitive environment files are excluded using
+  .gitignore.
+- The required .env.example will contain variable
+  names and placeholders only.
+- Assignment data and original filenames will be
+  preserved.
+- AI-generated implementation will be reviewed
+  and tested before submission.
+- Evaluation results will reflect actual observed
+  behavior rather than assumed success.
+
+## 8. Development Status
+
+At this stage, AI assistance has primarily supported
+planning, environment configuration, troubleshooting
+and documentation.
+
+The agent, tools, application interface and evaluation
+pipeline have not yet been implemented or tested.
+
+This document will be updated as development progresses,
+including additional prompts, AI-generated code,
+implementation decisions, corrections and test results.
+---
+
+## 9. Docker and WSL Troubleshooting
+
+**Date:** 15 December 2026
+
+### 9.1 AI Assistance
+
+ChatGPT assisted with:
+
+- Selecting the Windows AMD64 Docker installer.
+- Configuring the WSL 2 backend.
+- Identifying the disabled Virtual Machine Platform feature.
+- Providing the Administrator PowerShell command required
+  to enable the Windows feature.
+- Diagnosing the Docker daemon connection error.
+- Guiding Docker Engine initialization.
+- Verifying container execution using hello-world.
+
+### 9.2 Main Prompts and Technical Guidance
+
+The primary queries and discussions involved:
+
+- Selecting the appropriate Docker installation settings.
+- Understanding Docker account registration.
+- Resolving the Virtual Machine Platform error.
+- Resolving the Docker daemon connection failure.
+- Verifying Docker Engine and Docker Compose functionality.
+- Understanding Docker's role in the assignment requirements.
+
+### 9.3 Human Execution and Verification
+
+The developer manually performed the installation,
+system configuration, Windows restart and terminal
+verification commands.
+
+AI assistance was used for technical guidance,
+troubleshooting and documentation.
+
+### 9.4 Outcome
+
+- Docker Desktop installation: Successful
+- WSL 2 configuration: Successful
+- Docker Compose verification: Successful
+- Docker Engine initialization: Successful
+- Hello-world container execution: Successful
+
+### 9.5 Development Status
+
+The development environment is operational.
+
+The SAGE application, Dockerfile, Docker Compose
+configuration and application-level testing have
+not yet been completed.
+
+**Status:** Environment setup and Docker verification
+completed successfully.
+
