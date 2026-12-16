@@ -427,7 +427,7 @@ mandatory submission files.
 | Tool implementation | Pending |
 | SAGE Docker configuration | Pending |
 | Evaluation scenarios | Pending |
-| GitHub publication | Pending |
+| GitHub publication | Completed |
 | Demonstration video | Pending |
 
 ---
@@ -531,3 +531,58 @@ Docker container execution: VERIFIED.
 SAGE-specific Dockerfile, Docker Compose configuration,
 application integration and end-to-end container
 testing: PENDING.
+## 14. GitHub Repository Configuration and Initial Publication
+
+**Date:** 16 December 2026
+
+### 14.1 Repository Configuration
+
+- Repository name: SAGE
+- Repository owner: AaryaJirwankar
+- Visibility: Public
+- Default branch: main
+- Existing local Git repository connected to GitHub.
+- README and .gitignore maintained locally to avoid
+  conflicting repository initialization.
+
+### 14.2 Initial Publication
+
+- Reviewed staged files before committing.
+- Verified exclusion of .env and .venv.
+- Performed a preliminary secret keyword check.
+- Created the initial Git commit.
+- Configured the GitHub remote origin.
+- Authenticated using Git Credential Manager.
+- Pushed the initial project structure, assignment
+  dataset and documentation to GitHub.
+
+### 14.3 Challenges and Resolution
+
+- An unnecessary screenshot file (image.png) was
+  removed before committing.
+- Git displayed LF-to-CRLF line-ending warnings.
+  These did not prevent staging or committing.
+- A duplicated remote configuration command caused
+  a syntax error, resolved by correcting the command.
+- Browser authentication temporarily interrupted
+  the push. Authentication and publication were
+  subsequently completed successfully.
+
+### 14.4 Verification
+
+- Remote fetch and push URLs verified.
+- Initial GitHub push completed successfully.
+- Local main branch tracks origin/main.
+- Git confirmed "Everything up-to-date".
+- Repository files verified through the GitHub interface.
+
+Repository:
+https://github.com/AaryaJirwankar/SAGE
+
+### 14.5 Status
+
+Initial repository publication: Completed.
+
+Application implementation, dependency installation,
+application-level Docker configuration, evaluation
+and demonstration video remain pending.

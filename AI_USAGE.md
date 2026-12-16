@@ -217,4 +217,31 @@ not yet been completed.
 
 **Status:** Environment setup and Docker verification
 completed successfully.
+## 10. GitHub Repository Setup and Publication
 
+**Date:** 16 December 2026
+
+### 10.1 AI Assistance
+
+ChatGPT was used to assist with:
+
+- GitHub repository configuration.
+- Git staging and initial commit commands.
+- Preliminary secret exposure checks.
+- Remote repository configuration.
+- Git Credential Manager authentication.
+- Troubleshooting command syntax and authentication issues.
+- Documentation of setup decisions and verification results.
+
+### 10.2 Human Verification
+
+All commands were executed manually by the developer.
+Terminal outputs and GitHub repository contents were
+reviewed to verify successful publication.
+
+### 10.3 Outcome
+
+The initial SAGE repository was successfully published
+to GitHub, with the local main branch tracking origin/main.
+
+Application implementation and evaluation remain pending.
