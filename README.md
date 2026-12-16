@@ -1,6 +1,7 @@
-# SAGE — Technician Troubleshooting AI Agent
+# SAGE - Semantic Agent for Grounded Execution
 
-**AI-powered industrial maintenance and troubleshooting assistant**
+**AI-powered industrial maintenance and troubleshooting assistant.**
+SAGE is an intelligent, context-aware AI agent designed to assist industrial maintenance technicians through semantic understanding, grounded troubleshooting, data-driven decision-making, and controlled execution of maintenance operations.
 
 Developed by **Aarya Jirwankar**  
 AI Intern Technical Assignment — Verdantis  
