@@ -678,21 +678,40 @@ The current implementation prioritises the mandatory assignment requirements ove
 
 ## 16. AI-Assisted Development
 
-AI assistance was used during:
+SAGE was developed using a multi-tool AI-assisted development
+workflow, combining implementation, technical reasoning,
+independent review and manual verification.
 
-- Assignment requirement analysis
-- Architecture planning
-- Implementation
-- Debugging
-- Evaluation runner development
-- Documentation
-- Docker configuration and troubleshooting
+### AI Tools Used
 
-Development decisions, representative prompts, debugging activities and verification steps are documented in:
+| AI Tool | Purpose |
+|---|---|
+| ChatGPT | Assignment analysis, architecture planning, technical explanations, debugging, evaluation analysis and documentation. |
+| OpenAI Codex | Coding assistance, implementation support and code refinement. |
+| Claude | Independent review of implementation decisions, evaluation results and technical correctness. |
+| Google Gemini | Runtime language model powering SAGE through LiteLLM, including reasoning, tool selection and response generation. |
+
+### Development Approach
+
+- Analysed the assignment requirements before implementation.
+- Used AI assistance to plan and implement individual modules.
+- Reviewed implementation decisions and evaluation outputs
+  using multiple AI tools.
+- Manually executed and verified critical functionality.
+- Investigated errors and refined the implementation iteratively.
+- Tested tenant isolation, work order confirmation and
+  persistent storage.
+- Executed all 15 supplied evaluation scenarios.
+- Verified Docker-based execution.
+- Documented observed limitations and execution issues.
+
+AI-generated suggestions were treated as development assistance
+rather than automatically accepted as correct.
+
+Representative prompts, development decisions, debugging
+activities and verification steps are documented in:
 
 [AI_USAGE.md](AI_USAGE.md)
-
-The project was developed through an iterative AI-assisted workflow involving implementation, manual execution, inspection of observed results and correction of identified issues.
 
 ---
 
