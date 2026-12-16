@@ -245,3 +245,34 @@ The initial SAGE repository was successfully published
 to GitHub, with the local main branch tracking origin/main.
 
 Application implementation and evaluation remain pending.
+## 11. Dependency Selection and Verification
+
+**Date:** 16 December 2026
+
+### 11.1 AI Assistance
+
+ChatGPT assisted with:
+
+- Selection of libraries for agent orchestration,
+  LLM integration, data processing and the chat interface.
+- Dependency installation commands.
+- Dependency consistency verification.
+- Creation of requirements.txt for reproducibility.
+
+### 11.2 Human Verification
+
+The developer manually executed the installation
+and verification commands within the virtual environment.
+
+The dependency consistency check returned:
+"No broken requirements found."
+
+The generated requirements.txt was verified.
+
+### 11.3 Outcome
+
+Local dependency installation and verification
+completed successfully.
+
+Docker compatibility and application-level
+testing remain pending.
