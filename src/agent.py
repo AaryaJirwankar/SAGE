@@ -95,7 +95,29 @@ ORDER_PROPERTIES = {
 
 ORDER_REQUIRED = list(ORDER_PROPERTIES)
 
-TOOL_SCHEMAS = [
+TOOL_SCHEMAS = [    {
+        "type": "function",
+        "function": {
+            "name": "get_downtime_summary",
+            "description": (
+                "Calculate total downtime per asset for the "
+                "current tenant over the requested number of months "
+                "and identify the asset with the highest downtime."
+            ),
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "months": {
+                        "type": "integer",
+                        "description": "Number of months to analyse.",
+                        "minimum": 1,
+                        "maximum": 12
+                    }
+                },
+                "required": ["months"]
+            }
+        }
+    },
     tool_schema(
         "get_asset_details",
         "Find an authorized asset by ID, name or location.",
@@ -256,6 +278,7 @@ class SageAgent:
             "get_troubleshooting_guide":
                 self.tools.get_troubleshooting_guide,
             "check_spare_parts": self.tools.check_spare_parts,
+            "get_downtime_summary": self.tools.get_downtime_summary,
             "prepare_work_order": self.tools.prepare_work_order
         }
 
@@ -365,7 +388,8 @@ class SageAgent:
         confirmations = {
             "yes",
             "confirm",
-            "yes confirm",
+           "yes confirm",
+           "yes confirmed",
             "yes please",
             "yes create it",
             "yes create the work order",
@@ -382,6 +406,7 @@ class SageAgent:
             "no",
             "cancel",
             "no thanks",
+            "actually no cancel that ill fix it now",
             "no dont create it",
             "dont create it",
             "cancel it",

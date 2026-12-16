@@ -198,6 +198,57 @@ class TechnicianTools:
 
     # Work order preparation: no database write
 
+    def get_downtime_summary(self, months: int = 6):
+        import pandas as pd
+
+        months = int(months)
+
+        if not 1 <= months <= 12:
+            return {
+                "status": "error",
+                "message": "Months must be between 1 and 12."
+            }
+
+        end_date = pd.Timestamp("2026-12-01")
+        start_date = end_date - pd.DateOffset(months=months)
+
+        df = self.loader.get_work_orders(
+            self.session.tenant_id
+        )
+
+        df["reported_date"] = pd.to_datetime(
+            df["reported_date"], errors="coerce"
+        )
+
+        df["downtime_hours"] = pd.to_numeric(
+            df["downtime_hours"], errors="coerce"
+        )
+
+        df = df[
+            (df["reported_date"] >= start_date)
+            & (df["reported_date"] < end_date)
+        ].dropna(subset=["downtime_hours"])
+
+        totals = (
+            df.groupby("asset_id")["downtime_hours"]
+            .sum()
+            .sort_values(ascending=False)
+        )
+
+        if totals.empty:
+            return {"status": "not_found"}
+
+        return {
+            "status": "found",
+            "start_date": str(start_date.date()),
+            "end_date_exclusive": str(end_date.date()),
+            "highest_downtime_asset": str(totals.index[0]),
+            "highest_downtime_hours": float(totals.iloc[0]),
+            "asset_totals": {
+                str(asset): float(hours)
+                for asset, hours in totals.items()
+            }
+        } 
     def prepare_work_order(
         self,
         asset_id: str,
