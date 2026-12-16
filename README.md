@@ -698,13 +698,15 @@ The project was developed through an iterative AI-assisted workflow involving im
 
 ## 17. Demo Video
 
-**Demo video link:** Pending recording and upload.
+[Watch the SAGE Demo Video on Google Drive](https://drive.google.com/file/d/1PqMgLCns9HRcmiLcxYGYFD9adCwfDG5t/view?usp=sharing)
 
-The demonstration will cover:
+The demonstration covers:
 
 1. A normal equipment troubleshooting conversation.
 2. Work order creation after explicit user confirmation.
 3. A blocked cross-tenant data access attempt.
+
+The video is available to anyone with the link.
 
 ---
 
