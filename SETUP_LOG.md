@@ -624,3 +624,58 @@ reproducible installation.
 - requirements.txt creation: VERIFIED.
 - Docker dependency compatibility: PENDING.
 - Application implementation: PENDING.
+## 16. Data Access Layer and Session Management
+
+**Date:** 16 December 2026
+
+### 16.1 Data Access Layer
+
+Created `src/data_loader.py` to handle:
+
+- CSV and JSON dataset loading.
+- Missing-value normalization.
+- Tenant-specific data filtering.
+- Invalid tenant ID rejection.
+- Troubleshooting guide retrieval.
+- Shared failure-code access.
+
+Pandas was selected for structured data retrieval.
+An explicit filename mapping was used for guide access.
+
+### 16.2 Session Management
+
+Created `src/session.py` to handle:
+
+- Technician identity validation.
+- Tenant membership verification.
+- Unique session ID generation using UUID.
+- Immutable session context using a frozen dataclass.
+- Rejection of unauthorized technician-tenant combinations.
+
+### 16.3 Verification Results
+
+| Test | Result |
+|---|---|
+| Dataset loading | PASSED |
+| Acme Steel asset count (12) | PASSED |
+| Nova Pharma asset count (9) | PASSED |
+| Asset-level tenant isolation | PASSED |
+| Centrifugal pump guide retrieval | PASSED |
+| Authorized session creation | PASSED |
+| Unauthorized session creation | PASSED |
+
+### 16.4 Security Verification
+
+Technician T-101 was successfully assigned to
+the acme-steel tenant.
+
+An attempt to create a session for T-101 under
+nova-pharma was rejected with PermissionError.
+
+### 16.5 Current Status
+
+Data access and session management implemented
+and initial verification completed.
+
+Agent tool integration and end-to-end tenant
+isolation testing remain pending.
